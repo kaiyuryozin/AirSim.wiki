@@ -16,4 +16,4 @@ Drones in AirSim
 
 Cars in AirSim  
 
-![Cars in AirSim](https://github.com/kaiyuryozin/AirSim/raw/master/docs/images/car_demo_video.png) 
+[![Cars in AirSim](https://github.com/kaiyuryozin/AirSim/raw/master/docs/images/car_demo_video.png)](https://youtu.be/gnz1X3UNM5Y) 
