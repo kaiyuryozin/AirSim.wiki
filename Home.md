@@ -39,6 +39,13 @@ Cars in AirSim
 
 # How to Get It
 
+**Windows**
+* [Download binaries](https://github.com/Microsoft/AirSim/blob/master/docs/use_precompiled.md)
+* [Build it](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)  
+
+**Linux**
+* [Build it](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)
+
 # How to Use It
 
 # Tutorials
