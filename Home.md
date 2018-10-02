@@ -1,6 +1,16 @@
-**[Welcome to the AirSim](https://github.com/Microsoft/AirSim) **
+[**Welcome to the AirSim**](https://github.com/Microsoft/AirSim)
 
 AirSimへようこそ
+
+1. What's New
+1. How to Get It
+1. How to Use It
+1. Tutorials
+1. Participate
+1. Contact
+1. FAQ
+1. License
+
 AirSimは、Unreal Engineをベースにした無人機、車などのシミュレータです。   
 これはオープンソースのクロスプラットフォームであり、物理的および視覚的に現実的なシミュレーションのためのPX4などの一般的なフライトコントローラとのハードウェアループをサポートしています。  
 Unrealプラグインとして開発され、必要なUnreal環境に簡単にドロップできます。  
@@ -17,3 +27,26 @@ Drones in AirSim
 Cars in AirSim  
 
 [![Cars in AirSim](https://github.com/kaiyuryozin/AirSim/raw/master/docs/images/car_demo_video.png)](https://youtu.be/gnz1X3UNM5Y) 
+
+# What's New
+
+* AirSimは、[複数の車両](https://github.com/Microsoft/AirSim/blob/master/docs/multi_vehicle.md)のフル機能を備えています。 AirSim 1.2がリリースされました！   
+* このバージョンでは、[API](https://github.com/Microsoft/AirSim/blob/master/docs/upgrade_apis.md)と[settings.json](https://github.com/Microsoft/AirSim/blob/master/docs/upgrade_settings.md)に大きな変更があります。   
+* APIのアップグレードと設定の[アップグレードに関するドキュメント](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_upgrade.md)をご覧ください。
+* Unreal Engine 4.18とVisual Studio 2017にアップグレードしました（アップグレード手順を参照）  
+
+[新しく追加された機能のリスト](https://github.com/Microsoft/AirSim/blob/master/docs/whats_new.md)
+
+# How to Get It
+
+# How to Use It
+
+# Tutorials
+
+# Participate
+
+# Contact
+
+# FAQ
+
+# License
