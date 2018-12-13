@@ -52,30 +52,31 @@ AirSimの使い方
 fatal errorfatal error: : file  
 '/usr/include/linux/version.h''/usr/include/linux/version.h'  has  been  modified  since  the  precompiled  header
 ```
+この場合、そのメッセージの後に続く* .gchファイルを探して削除して、もう一度やり直してください。  
+ここでは、Unreal Engineのフォーラムに関連するスレッドがあります。  
 
-この場合、そのメッセージの後に続く* .gchファイルを探して削除して、もう一度やり直してください。ここでは、Unreal Engineのフォーラムに関連するスレッドがあります。
+コンソールに他のコンパイルエラーが表示された場合は、それらのソースファイルを開いて、変更が原因であるかどうか確認してください。  
+そうでない場合は、GitHubの問題として報告してください。  
 
-コンソールに他のコンパイルエラーが表示された場合は、それらのソースファイルを開いて、変更が原因であるかどうか確認してください。そうでない場合は、GitHubの問題として報告してください。
-
-Unrealがクラッシュしました！何が問題になったのかをどうやって知るのですか
+* Unrealがクラッシュしました！何が問題になったのかをどうやって知るのですか
 MyUnrealProject / Saved / Crashesフォルダーに移動し、そのサブディレクトリー内のMyProject.logファイルを検索します。このファイルの最後にスタックトレースとメッセージが表示されます。また、Diagnostics.txtファイルを参照することもできます。
 
-LinuxでIDEを使用するには？
+* LinuxでIDEを使用するには？
 Qt CreatorまたはCodeLiteを使用することができます。 Qt Creatorの使用方法はこちらから入手できます。
 
-WindowsマシンからLinux用にコンパイルすることはできますか？
+* WindowsマシンからLinux用にコンパイルすることはできますか？
 はい、できますが、テストしていません。ここで指示を見つけることができます。
 
-AirSimはどのコンパイラとstdlibを使用しますか？
+* AirSimはどのコンパイラとstdlibを使用しますか？
 Unreal Engineと同じコンパイラ、Clang 5.0、stdlib、libc ++を使用しています。 AirSimのsetup.shは自動的に両方をダウンロードします。 libc ++のソースコードは、llvm-source-（version）フォルダに複製され、lcv-libc ++を使用するllvm-buildフォルダに組み込まれています。
 
-AirSimでどのようなバージョンのCMakeを使用していますか？
+* AirSimでどのようなバージョンのCMakeを使用していますか？
 3.9.0以上。これはUbuntu 16.04のデフォルトではないので、setup.shはそれをインストールします。 cmake --versionを使ってCMakeのバージョンを確認することができます。古いバージョンをお使いの場合は、以下の手順に従ってください。またはCMakeのWebサイトを参照してください。
 
-BashOnWindowsでAirSimをコンパイルできますか？
+* BashOnWindowsでAirSimをコンパイルできますか？
 はい。ただし、BashOnWindowsからUnrealを実行することはできません。したがって、これはLinuxのコンパイルをチェックするのには有益ですが、エンドツーエンドの実行はチェックしないでください。 BashOnWindowsインストールガイドを参照してください。以前のバージョンにはさまざまな問題があったため、最新バージョン（Windows 10 Creators Edition）を使用してください。また、Visual Studioのコマンドプロンプトからbashを起動しないでください。そうしないと、CMakeがVC ++を見つけて試してみるかもしれません！
 
-Unreal on Linuxの実行に関する詳細はどこで確認できますか？
+* Unreal on Linuxの実行に関する詳細はどこで確認できますか？
 ここから始める：Unreal on Linux
 LinuxでUnrealを構築する
 Unreal Linuxのサポート
